@@ -1,0 +1,5 @@
+/target
+/msidump
+/.idea
+/metas_unclib_setup_*.msi
+/*/lib/

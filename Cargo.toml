@@ -1,0 +1,16 @@
+[workspace]
+resolver = "3"
+members = ["mono-debug-helpers-sys","unclib","unclib-core"]
+
+[workspace.dependencies]
+wrapped_mono = "0.4.0"
+tempdir = "0.3.7"
+msi = "0.10.0"
+cab = "0.6.0"
+bindgen = "0.72.1"
+
+[workspace.package]
+edition = "2024"
+
+[profile.dev.build-override]
+debug = true

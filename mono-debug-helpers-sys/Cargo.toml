@@ -1,0 +1,10 @@
+[package]
+name = "mono-debug-helpers-sys"
+version = "0.1.0"
+edition.workspace = true
+
+[dependencies]
+wrapped_mono = {workspace = true}
+
+[build-dependencies]
+bindgen = {workspace = true}
